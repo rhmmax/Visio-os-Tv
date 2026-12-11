@@ -243,12 +243,8 @@ public class MainActivity extends Activity {
         card.setContentDescription(app.label);
 
         ImageView icon = new ImageView(this);
-        try {
-            Drawable drawable = getPackageManager().getApplicationIcon(app.info);
-            icon.setImageDrawable(drawable);
-        } catch (PackageManager.NameNotFoundException ignored) {
-            icon.setImageDrawable(shape(ACCENT, 12));
-        }
+        Drawable drawable = getPackageManager().getApplicationIcon(app.info);
+        icon.setImageDrawable(drawable);
         icon.setScaleType(ImageView.ScaleType.FIT_CENTER);
         card.addView(icon, new LinearLayout.LayoutParams(dp(42), dp(42)));
 
