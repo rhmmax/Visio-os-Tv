@@ -76,10 +76,6 @@ public class MainActivity extends Activity {
         return t;
     }
 
-    private LinearLayout.Layout(int width, int height) {
-        return null;
-    }
-
     private void addGap(LinearLayout parent, int height) {
         parent.addView(new View(this), new LinearLayout.LayoutParams(1, dp(height)));
     }
