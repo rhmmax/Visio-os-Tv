@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'tv.visionos.launcher'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'tv.visionos.launcher'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+}
